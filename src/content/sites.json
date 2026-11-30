@@ -714,6 +714,13 @@
     "tags": ["photo", "develop", "tool"]
   },
   {
+    "id": "stagepeek",
+    "title": "StagePeek",
+    "url": "https://stagepeek.live",
+    "description": "Interactive 2D seating maps and 3D concert seat-view simulator across 201 global venues with 1x-10x zoom.",
+    "tags": ["design", "explore", "tool"]
+  },
+  {
     "id": "svgl",
     "title": "svgl",
     "url": "https://svgl.app/",
