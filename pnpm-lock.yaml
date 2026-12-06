@@ -236,8 +236,8 @@ importers:
         version: 5.1.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     devDependencies:
       '@area44/biome-config':
-        specifier: ^2.3.4
-        version: 2.3.4
+        specifier: ^3.1.1
+        version: 3.1.1(@biomejs/biome@2.6.10)
       '@biomejs/biome':
         specifier: ^2.6.10
         version: 2.6.10
@@ -259,8 +259,13 @@ importers:
 
 packages:
 
-  '@area44/biome-config@2.3.4':
-    resolution: {integrity: sha512-Z73tyLU2PkykluCQWyMTsPkW/sDXigR1uGgF0wfaLZKH6G9ro4oiJ2I/i86CzyJkc7QOLbtLuPR++YuM8qcszQ==}
+  '@area44/biome-config@3.1.1':
+    resolution: {integrity: sha512-ka1FtxNxX6A/DrhPAW4CVOe/gZjqVvNwWHxt6SCwUKxEpvc1uSN3dwldoWbk5Qg12C1ExhNeXQwfnr+Yhfbzkw==}
+    peerDependencies:
+      '@biomejs/biome': '>=2.6.2 <3'
+    peerDependenciesMeta:
+      '@biomejs/biome':
+        optional: true
 
   '@astrojs/compiler-binding-android-arm64@0.5.3':
     resolution: {integrity: sha512-ThyoCqtrdp6UwmMvScluDll4vvj4kXwUPKHYozLbXJKPH5zrJ8sr5xQJVOk0YvgBrCvGBA/lPVVLyEp1aLuBYg==}
@@ -2838,7 +2843,9 @@ packages:
 
 snapshots:
 
-  '@area44/biome-config@2.3.4': {}
+  '@area44/biome-config@3.1.1(@biomejs/biome@2.6.10)':
+    optionalDependencies:
+      '@biomejs/biome': 2.6.10
 
   '@astrojs/compiler-binding-android-arm64@0.5.3':
     optional: true

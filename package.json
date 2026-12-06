@@ -32,7 +32,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@area44/biome-config": "^2.3.4",
+    "@area44/biome-config": "^3.1.1",
     "@biomejs/biome": "^2.6.10",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
