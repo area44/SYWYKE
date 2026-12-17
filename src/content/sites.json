@@ -707,6 +707,13 @@
     "tags": ["ai", "photo", "tool"]
   },
   {
+    "id": "spokesx-tools",
+    "title": "SpokesX Video & Audio Tools",
+    "url": "https://www.spokesx.com/tools",
+    "description": "13 free browser-based calculators and checkers for short-form video specs, LUFS audio loudness, bitrates, WebVTT/SRT captions, and script timing.",
+    "tags": ["video", "ai", "tool"]
+  },
+  {
     "id": "squoosh",
     "title": "Squoosh",
     "url": "https://squoosh.app",
