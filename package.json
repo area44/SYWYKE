@@ -16,12 +16,12 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.91.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "shadcn": "^4.24.1",
@@ -35,10 +35,10 @@
     "@area44/biome-config": "^2.3.4",
     "@biomejs/biome": "^2.6.11",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "pagefind": "^1.6.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
