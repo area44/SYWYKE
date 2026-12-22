@@ -819,6 +819,13 @@
     "tags": ["develop", "tool", "opensource"]
   },
   {
+    "id": "webgpu-storm-clouds",
+    "title": "WebGPU storm clouds",
+    "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+    "description": "Pause a lightning strike and read the WGSL shaders that draw the clouds and the bolt.",
+    "tags": ["develop", "learn", "opensource"]
+  },
+  {
     "id": "windstatic",
     "title": "Windstatic",
     "url": "https://windstatic.com",
