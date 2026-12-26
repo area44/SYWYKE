@@ -294,6 +294,13 @@
     "tags": ["design", "develop"]
   },
   {
+    "id": "healthvietnam",
+    "title": "Health Vietnam",
+    "url": "https://healthvietnam.com",
+    "description": "Free, browser-private clinical calculators, 52 evidence-based health quizzes, and Remote MCP reference across 15 languages.",
+    "tags": ["learn", "tool", "explore", "opensource"]
+  },
+  {
     "id": "heic2jpeg",
     "title": "HEIC to JPEG",
     "url": "https://heic2jpg.vercel.app",
