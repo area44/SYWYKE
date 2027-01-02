@@ -259,6 +259,13 @@
     "tags": ["ai", "tool"]
   },
   {
+    "id": "genplenty",
+    "title": "GenPlenty",
+    "url": "https://genplenty.com/",
+    "description": "Animate a still image with a motion prompt and check the credit estimate before rendering.",
+    "tags": ["video", "ai", "tool"]
+  },
+  {
     "id": "git-io",
     "title": "Git.io",
     "url": "https://git.io",
